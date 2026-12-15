@@ -13,6 +13,16 @@ curseforge.id = 975120
 [dependencies]
 java-objc-bridge = "1.1"
 
+["26.4".dependencies]
+fabric = "0.17.0"
+forge = "26.4-67.0.0"
+neoforge = "26.4.0.0-beta"
+fancymodloader = "13.0.0"
+sodium = "mc26.4-0.9.4-fabric"
+modmenu = "22.0.0-rc.1"
+cloth-config = "26.4.173+fabric"
+yacl = "3.9.12+26.4-fabric"
+
 ["26.3".dependencies]
 fabric = "0.17.0"
 forge = "26.3-66.0.0"
